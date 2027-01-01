@@ -15,7 +15,7 @@ It is for family historians who have a page image and need to know what it says,
 
 ## Get it
 
-Ways to add this skill to Claude and other assistants are in the [release notes](https://github.com/AndreMP97/portuguese-parish-records/releases/latest).
+Ways to add this skill to Claude and other assistants are on the [setup page](https://github.com/AndreMP97/portuguese-parish-records/blob/setup/README.md).
 
 ## Use
 
