@@ -1,0 +1,12 @@
+{
+  "name": "portuguese-parish-records",
+  "owner": { "name": "portuguese-parish-records maintainers" },
+  "metadata": { "description": "A skill for reading old handwritten Portuguese parish registers." },
+  "plugins": [
+    {
+      "name": "portuguese-parish-records",
+      "source": "./",
+      "description": "Read, transcribe and search old handwritten Portuguese parish registers: baptisms, marriages and deaths."
+    }
+  ]
+}
