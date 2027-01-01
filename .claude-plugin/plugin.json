@@ -2,7 +2,20 @@
   "name": "portuguese-parish-records",
   "version": "1.0.0",
   "description": "Read, transcribe and search old handwritten Portuguese parish registers: baptisms, marriages and deaths.",
-  "author": { "name": "portuguese-parish-records maintainers" },
+  "author": {
+    "name": "portuguese-parish-records maintainers"
+  },
   "license": "MIT",
-  "keywords": ["genealogy", "family-history", "portuguese", "azores", "madeira", "parish-registers", "paleography", "transcription"]
+  "keywords": [
+    "genealogy",
+    "family-history",
+    "portuguese",
+    "azores",
+    "madeira",
+    "parish-registers",
+    "paleography",
+    "transcription"
+  ],
+  "homepage": "https://github.com/AndreMP97/portuguese-parish-records#readme",
+  "repository": "https://github.com/AndreMP97/portuguese-parish-records"
 }
