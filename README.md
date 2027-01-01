@@ -42,6 +42,8 @@ Attach the largest page image you can get, and ask, for example:
 
 The skill is one text file with instructions. It has no server, collects nothing and sends nothing anywhere. It includes one short JavaScript snippet that the assistant can run in the browser page showing a book image, to make pale ink clearer. The snippet only reads that image and draws a copy on screen. The skill tells the assistant not to upload a page to an outside service without your approval.
 
+See the [Privacy policy](PRIVACY.md).
+
 ## Limits
 
 AI misreads old handwriting, sometimes with confidence. The skill asks for doubts to be marked and for key names to be read twice, but it can't remove the risk. Check the image yourself, or ask an experienced reader, before you add anyone to a tree. Follow the rules of the archive that hosts the images.
