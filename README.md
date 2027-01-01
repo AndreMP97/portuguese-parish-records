@@ -13,22 +13,9 @@ It is for family historians who have a page image and need to know what it says,
 - Checks whether a record is really about the right person, not just someone with the same name.
 - Avoids common traps: witnesses taken for parents, godparents taken for grandparents, a late wife taken for a mother.
 
-## Install
+## Get it
 
-**Claude app:** download this repository as a ZIP and unzip it. Zip the folder `skills/portuguese-parish-records` on its own, then upload that ZIP where you manage skills in Claude's settings.
-
-**Claude Code:**
-
-```
-claude plugin marketplace add AndreMP97/portuguese-parish-records
-claude plugin install portuguese-parish-records@portuguese-parish-records
-```
-
-**Other agents that support skills:**
-
-```
-npx skills add AndreMP97/portuguese-parish-records
-```
+Ways to add this skill to Claude and other assistants are in the [release notes](https://github.com/AndreMP97/portuguese-parish-records/releases/latest).
 
 ## Use
 
