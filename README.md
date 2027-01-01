@@ -48,6 +48,10 @@ See the [Privacy policy](PRIVACY.md).
 
 AI misreads old handwriting, sometimes with confidence. The skill asks for doubts to be marked and for key names to be read twice, but it can't remove the risk. Check the image yourself, or ask an experienced reader, before you add anyone to a tree. Follow the rules of the archive that hosts the images.
 
+## Credits
+
+Created by [AndreMP97](https://github.com/AndreMP97), from hands-on work with real parish books, and written with the help of Claude.
+
 ## Contributing
 
 Corrections, abbreviations and reading tips are welcome. Please leave out details about living people.
