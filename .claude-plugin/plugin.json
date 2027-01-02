@@ -1,6 +1,6 @@
 {
   "name": "portuguese-parish-records",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Read, transcribe and search old handwritten Portuguese parish registers: baptisms, marriages and deaths.",
   "author": {
     "name": "portuguese-parish-records maintainers"
