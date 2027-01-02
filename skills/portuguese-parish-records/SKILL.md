@@ -12,13 +12,13 @@ Turn images of handwritten Portuguese church records into reliable text, and fin
 ## Ground rules
 - Read the handwriting from the image itself. Ordinary OCR software fails on this writing, so its output is a hint at most.
 - Handwriting-recognition tools (HTR) get names and dates wrong too. Use them to find where to look. A page counts as read only when the image itself was read. Machine readings never prove a link, and never replace a second reading. Don't upload a page to an outside service without the user's approval.
-- Never fill a gap with the name you hope to find. Read before you compare: write down what the entry says first, and only then open the list of wanted names. Never write "matches the book" or "parents agree" for lines too faded to read.
+- Never fill a gap with the name you hope to find. Read before you compare: write down what the entry says first, and only then open the list of wanted names. Never write "matches the book" or "parents agree" for lines too faded to read. A name given in the request is not a reading: if the page doesn't clearly say it, mark it [?].
 - Never say a page was read if it was only skimmed or couldn't be opened. Wait until the image is fully loaded and sharp. If it stays blurred, it is NOT READ, never a negative.
 - The person sending the pages may not be able to read the writing. Don't ask them to decipher it.
 - Leave out nothing that contradicts the expected answer.
 
 ## Before reading
-1. Note the book code, parish, record type and years. Many archives build the code from the place, parish, type, years and image number, as in the made-up `ISLAND-TOWN-PARISH-B-1800-1820_0045`. In Azores codes of this kind, B is baptisms and C is marriages.
+1. Note the book code, parish, record type and years. Many archives build the code from the place, parish, type, years and image number, as in the made-up `ISLAND-TOWN-PARISH-B-1800-1820_0045`. In Azores codes of this kind, B is baptisms and C is marriages. Open the first pages and check that the book is what you were told: type, parish and years. A book of deaths can be handed over as a book of weddings. If it isn't the right one, stop and say so.
 2. List the names wanted, with spouses, parents and rough dates. Keep this list closed while you write down an entry.
 3. List the other surnames in the family, to catch unexpected records.
 4. Note the image number and the leaf number on the paper. They are often different. The same book can also have different image numbers on two sites: in some Azores books, the numbers on culturacores were 1 or 2 lower than on FamilySearch. Always say whose number it is, and check the dates on the page before trusting it.
@@ -39,9 +39,9 @@ Turn images of handwritten Portuguese church records into reliable text, and fin
      In testing, this brought back dates, set phrases and some words, but not safe names. Use it on a deciding entry, not on a whole book. Say in the report that the image was cleaned, and have a fresh reader look at it too.
    - Enlarging doesn't add detail: if the image itself is small, get a larger one before giving up.
 3. **Start with the margin.** It often has the names and the record number. Margins can be wrong or missing, so read the record too. Some priests underlined the names of the bride and groom inside the text: look for those first.
-4. **Learn the hand.** Use the set phrases that repeat in every record to see how this priest writes each letter. Then use that to read the names.
+4. **Learn the hand.** Use the set phrases that repeat in every record to see how this priest writes each letter. Then use that to read the names. For a difficult priest, find the set words in five entries and compare the shape of each letter before reading any name. In testing, entries that several readers had given up on were read this way, with the local contrast script at R = 32, GAIN = 2.5.
 5. **Transcribe the record**, line by line for important ones.
-   - Mark where the entry starts and ends. A name from the entry above, or from the facing page, can slip into ours. Before saying that a cited page shows a different couple, read every entry on both facing pages.
+   - Mark where the entry starts and ends. A name from the entry above, or from the facing page, can slip into ours. Before saying that a cited page shows a different couple, read every entry on both facing pages. Inside one entry, check that the mother you write comes right after the father's name and isn't the bride, or a name from the line above or below.
    - Mark where the witnesses begin ("testemunhas", "sendo presentes"). A witness is easily taken for the groom, the bride or a parent: a wedding witness can end up recorded as the bride's father. Accept a parent only when "filho de" or "filha de" comes before the name.
    - Mark where the set opening formula ends and the names begin. Words such as "Concilio Tridentino" are not names.
    - Quote the birthplace clause word for word. Read it to the last letter: "natural" is one person, "naturais" (or "naturaes") is two or more, often the parents. Say who "este", "esta", "aquelle" and "aquella" point to before giving anyone a parish. Do the same with "elle" and "ella" before giving each parent a birthplace.
@@ -91,7 +91,7 @@ The same short form can mean different things: "fr~" can be Fernandes or Ferreir
 - **Numbers in words:** seis and sete, sessenta and setenta, três and treze, seiscentos and setecentos. Check them against the records before and after, which are normally in date order.
 - **Similar names:** Luzia and Luiza, Mariana and Maria Ana, Jacinto and Jacinta, Francisco and Francisca, Bernardo and Bernardino, Bárbara and Bernarda. Two sisters can have names this close, so read the letters before saying that a bride married twice.
 - **Birth and baptism dates** are different. Keep both.
-- **Days and months:** copy them in words and check them twice. Easy to confuse: vinte e seis, vinte e sete and vinte e oito; Março and Mayo; Outubro and Novembro. For a doubtful month, such as Junho or Julho, compare it letter by letter with the same word elsewhere on the page before using a gap between dates as a check.
+- **Days and months:** copy them in words and check them twice. Easy to confuse: vinte e seis, vinte e sete and vinte e oito; onze, sete and doze; dez and dous; Março and Mayo; Outubro and Novembro. For a doubtful month, such as Junho or Julho, compare it letter by letter with the same word elsewhere on the page before using a gap between dates as a check.
 - **Ages:** quote the unit. Months read as years changes the person. Read an age or a day written in words letter by letter: "vinte e dois" is not 32, and "desoito" is not 13 or 20.
 - **Short surnames and names of parents:** these are easy to misread: "Roiz" (Rodrigues) as another short surname, a surname as a different one with the same capital, "D.os" (Domingos) as João, "pedreiro" (mason) as "já defunto". Enlarge each parent's name to at least 3 times its size and read it twice, letter by letter.
 - **Years:** check each date against the first and last year of the book. A date after the book ends is misread, often by ten years.
@@ -109,7 +109,7 @@ The same short form can mean different things: "fr~" can be Fernandes or Ferreir
 - `[Pereira / Ferreira]`: two possible readings
 - `[illegible]`: can't be read
 - `[...]`: you left words out of a quote
-- `[torn]`, `[stain]`, `[cut]`: the paper is damaged
+- `[torn]`, `[stain]`, `[cut]`: the paper is damaged. If one letter is left, give that letter and don't complete the name.
 - `f(ilh)o`: letters added to complete an abbreviation
 - `[margin: ...]`: written in the margin
 - `[later note: ...]`: added afterwards, often in another hand. Give its own date if it has one.
